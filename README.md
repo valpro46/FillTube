@@ -2,9 +2,9 @@
 
 # FillTube
 
-A small Mac app for watching YouTube on a MacBook with a notch, using **every pixel of the screen** — including the strips on either side of the notch, which macOS full screen always leaves black.
+I was tired of all this unused space on my screen while watching content. So I made an app for that using Claude. This is a small Mac app for watching YouTube on a MacBook with a notch/dynamic island, using **every pixel of the screen** — including the strips on either side of the notch, which macOS full screen always leaves black.
 
-It's a normal, resizable window with tabs. When you want the whole screen, one key turns the window into a borderless panel that covers the entire display, notch area included.
+It works as a normal, resizable window with tabs. When you want to use the whole screen, one key turns the window into a borderless panel that covers the entire display, notch/dynamic island area included.
 
 <p align="center"><a href="https://ko-fi.com/valpro"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support FillTube on Ko-fi"></a></p>
 
