@@ -6,6 +6,8 @@ A small Mac app for watching YouTube on a MacBook with a notch, using **every pi
 
 It's a normal, resizable window with tabs. When you want the whole screen, one key turns the window into a borderless panel that covers the entire display, notch area included.
 
+<p align="center"><a href="https://ko-fi.com/valpro"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support FillTube on Ko-fi"></a></p>
+
 > FillTube is an independent project. It is not affiliated with, endorsed by, or sponsored by YouTube or Google. YouTube is a trademark of Google LLC.
 
 ## Features
@@ -81,6 +83,14 @@ If FillTube ever stops responding: Cmd+Option+Esc → FillTube → Force Quit.
 FillTube is a single Swift file (`FillTube.swift`) using Apple's WebKit, the same engine as Safari, to show the regular youtube.com website. For whole-screen mode it turns the window borderless, sizes it to the full display frame and places it above the menu bar. YouTube's full screen button is redirected into that mode instead of macOS full screen, which is what makes the area beside the notch usable.
 
 FillTube does not block, skip or alter ads, and it doesn't use the YouTube API or collect any data. It only stores your tabs and display preferences locally.
+
+## Support
+
+FillTube is free and open source. If it makes your screen feel a little bigger and you'd like to say thanks, you can buy me a coffee on Ko-fi:
+
+<a href="https://ko-fi.com/valpro"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support FillTube on Ko-fi"></a>
+
+Donations are entirely optional — the app is and stays free.
 
 ## License
 
