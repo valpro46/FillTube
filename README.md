@@ -10,6 +10,13 @@ It's a normal, resizable window with tabs. When you want the whole screen, one k
 
 > FillTube is an independent project. It is not affiliated with, endorsed by, or sponsored by YouTube or Google. YouTube is a trademark of Google LLC.
 
+## Before and after
+
+| macOS full screen | FillTube |
+|:---:|:---:|
+| <img src="screenshots/before.png" alt="Video in normal macOS full screen, with black bars above and below the picture" width="420"> | <img src="screenshots/after.png" alt="The same video in FillTube, filling the whole screen including the area beside the notch" width="420"> |
+| Black bars at the top and bottom; the strip beside the notch is wasted | The picture fills every pixel, right up to the top edge beside the notch |
+
 ## Features
 
 - **Whole screen, notch included** — the green button or Ctrl+Cmd+F covers the full display, top edge included.
